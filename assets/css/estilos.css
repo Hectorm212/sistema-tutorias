@@ -1,0 +1,30 @@
+:root {
+  --color-primario: #1d3557;
+  --color-secundario: #457b9d;
+  --color-riesgo-alto: #e63946;
+  --color-riesgo-medio: #f4a340;
+  --color-riesgo-bajo: #2a9d8f;
+}
+body { background-color: #f5f7fa; }
+.bg-primario { background-color: var(--color-primario) !important; }
+.card-metrica {
+  border: none;
+  border-radius: 14px;
+  box-shadow: 0 2px 10px rgba(0,0,0,.06);
+  padding: 1.25rem;
+  height: 100%;
+}
+.card-metrica .valor { font-size: 2rem; font-weight: 700; }
+.card-metrica .etiqueta { color: #6c757d; font-size: .85rem; text-transform: uppercase; letter-spacing: .04em; }
+.semaforo-dot {
+  display: inline-block; width: .65rem; height: .65rem; border-radius: 50%;
+}
+.tabla-hover-sombra tbody tr:hover { background-color: #eef3f8; }
+.login-wrap {
+  min-height: 100vh; display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(135deg, var(--color-primario), var(--color-secundario));
+}
+.login-card { border-radius: 16px; max-width: 400px; width: 100%; }
+@media print {
+  nav, footer, .no-imprimir { display: none !important; }
+}
